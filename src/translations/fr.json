@@ -108,7 +108,7 @@
     "attachmentStatus": "Pièce jointe",
     "attendingStaff": "Personnel présent",
     "benefitPlan.maxBeneficiaries.placeholder": "par exemple 100",
-    "benefitPlan.schema.placeholder": "par exemple : {\"key\" : \"value\"}",
+    "benefitPlan.schema.placeholder": "par exemple : '{\"key\" : \"value\"}'",
     "bill.amountDiscount": "Remise",
     "bill.amountNet": "Net",
     "bill.amountTotal": "Montant Total",
